@@ -32,3 +32,20 @@ Game::Game()
     board.setCell(player2.row, player2.col, PLAYER_2);
 }
 
+void Game::display() const {
+    board.print();
+    std::cout << "(X) Player 1 score: " << player1.score 
+              << "     (O) Player 2 score: " << player2.score << "\n";
+}
+
+Status Game::status() const {
+    int totalChips = player1.score + player2.score;
+
+    if (totalChips >= 4) {
+        if (player1.score > player2.score) return PLAYER_1_WINS;
+        if (player2.score > player1.score) return PLAYER_2_WINS;
+        return DRAW;
+    }
+
+    return ONGOING;
+}
