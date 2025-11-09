@@ -6,7 +6,20 @@
 Board::board(int r, int c) : rows(r), cols(c) { }
 
 void Board::print() const {
-
+    for (int i = 0; i < rows; ++i) {
+        for (int j = 0; j < cols; ++j) {
+            char gridPiece;
+            switch (grid[i][j]) {
+                case EMPTY: { toPrint = '.'; break; }
+                case WALL: { toPrint = '#'; break; }
+                case CHIP: { toPrint = 'C'; break; }
+                case PLAYER_1: { toPrint = 'X'; break; }
+                case PLAYER_2: { toPrint = 'O'; break; }
+            }
+            std::cout << gridPiece << ' ';
+        }
+        std::cout << '\n';
+    }
 }
 
 BoardElement Board::getCell() {
@@ -14,7 +27,7 @@ BoardElement Board::getCell() {
 }
 
 void Board::setCell() {
-
+    
 }
 
 void Board::generateBoard() {
