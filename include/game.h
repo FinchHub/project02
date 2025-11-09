@@ -16,6 +16,21 @@ enum Status {
     DRAW
 };
 
+enum Direction {
+    UP,
+    DOWN,
+    LEFT,
+    RIGHT
+};
+
+class Player {
+public:
+    int row;
+    int col;
+    int score;
+    char icon;
+};
+
 class Game {
 private:
     Board board;
