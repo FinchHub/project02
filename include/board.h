@@ -1,5 +1,10 @@
 #pragma once
 #include <vector>
+#include <iostream>
 
-std::vector<std::vector<char>> makeBoard();
-void printBoard(std::vector<std::vector<char>>& board);
+class Board {
+private: 
+
+public:
+
+};
