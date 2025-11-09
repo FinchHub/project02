@@ -2,8 +2,6 @@
 #include <vector>
 #include <iostream>
 
-// Doing this to hopefully make it a bit easier on me when
-// we turn it into a graphical game.
 enum BoardElement {
     EMPTY,
     WALL,
@@ -11,6 +9,8 @@ enum BoardElement {
     PLAYER_1,
     PLAYER_2
 };
+
+//Board presets?
 
 class Board {
 private: 
@@ -25,4 +25,6 @@ public:
     void print() const;
     BoardElement getCell(int row, int col) const;
     void setCell(int row, int col, BoardElement value);
+    bool isCellSafe(int row, int col) const; //Not sure if I need this, maybe to check if player can move to a location without going into a wall.
+
 };

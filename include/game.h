@@ -2,13 +2,6 @@
 #include <vector>
 #include "board.h"
 
-//Game should:
-//-Have private members to represent board
-//-Player tracking
-//-Game state variables (so I guess Status enums should go here?)
-//Constructor/Destructor
-//Display Const
-
 enum Status {
     ONGOING,
     PLAYER_1_WINS,
