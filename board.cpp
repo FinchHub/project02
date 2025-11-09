@@ -3,18 +3,18 @@
 #include <random>
 #include "board.h"
 
-Board::board(int r, int c) : rows(r), cols(c) { }
+Board::Board(int r, int c) : rows(r), cols(c), grid(r, std::vector<BoardElement>(c, EMPTY)) { }
 
 void Board::print() const {
     for (int i = 0; i < rows; ++i) {
         for (int j = 0; j < cols; ++j) {
             char gridPiece;
             switch (grid[i][j]) {
-                case EMPTY: { toPrint = '.'; break; }
-                case WALL: { toPrint = '#'; break; }
-                case CHIP: { toPrint = 'C'; break; }
-                case PLAYER_1: { toPrint = 'X'; break; }
-                case PLAYER_2: { toPrint = 'O'; break; }
+                case EMPTY: { gridPiece = '.'; break; }
+                case WALL: { gridPiece = '#'; break; }
+                case CHIP: { gridPiece = 'C'; break; }
+                case PLAYER_1: { gridPiece = 'X'; break; }
+                case PLAYER_2: { gridPiece = 'O'; break; }
             }
             std::cout << gridPiece << ' ';
         }
@@ -22,12 +22,12 @@ void Board::print() const {
     }
 }
 
-BoardElement Board::getCell() {
-
+BoardElement Board::getCell(int row, int col) const {
+    return grid[row][col];
 }
 
-void Board::setCell() {
-    
+void Board::setCell(int row, int col, BoardElement value) {
+   grid[row][col] = value; 
 }
 
 void Board::generateBoard() {
