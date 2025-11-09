@@ -34,6 +34,9 @@ public:
 class Game {
 private:
     Board board;
+    Player player1;
+    Player player2;
+
     Status gameStatus;
     int currentPlayer;
 
@@ -41,7 +44,11 @@ private:
     //probably wrong on setting them up. I'll come back to them.
 
 public:
-    //this isn't right anymore. gotta refactor
-    std::vector<std::vector<char>> placePlayers(std::vector<std::vector<char>> board);
-    void playGame(std::vector<std::vector<char>> board);
+    //Come back to this
+    Game();
+    virtual ~Game() = default;
+
+    Status status() const;
+    void display() const;
+    void playGame();
 };
