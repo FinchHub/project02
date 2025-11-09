@@ -29,6 +29,8 @@ int main() {
             continue;
         }
 
+        std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+
         if (menuOption == 1) {
             Game game;
 
