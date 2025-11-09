@@ -1,6 +1,6 @@
 #pragma once
 #include <vector>
-#include "board.cpp"
+#include "board.h"
 
 //Game should:
 //-Have private members to represent board
@@ -39,9 +39,6 @@ private:
 
     Status gameStatus;
     int currentPlayer;
-
-    //Maybe some stuff to track moves and scores. Just ballparking these variables,
-    //probably wrong on setting them up. I'll come back to them.
 
 public:
     //Come back to this
