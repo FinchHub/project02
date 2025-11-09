@@ -34,11 +34,10 @@ private:
     int currentPlayer;
 
 public:
-    //Come back to this
     Game();
     virtual ~Game() = default;
 
     Status status() const;
     void display() const;
-    void playGame();
+    void gameTurn();
 };
