@@ -49,7 +49,7 @@ Status Game::status() const {
 }
 
 void Game::gameTurn() {
-    //Originally declared this with an if-statement but wouldn't let me do that.
+    //Originally declared this with an if-statement but it wouldn't let me do that.
     //Ternaries are confusing to me but it's the only way I could get it to work.
     Player& current = (currentPlayer == 1) ? player1 : player2;
 

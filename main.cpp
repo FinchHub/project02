@@ -1,3 +1,6 @@
+//AI was used to refactor some of my existing code from Project 1, like
+//my extremely repetitive movement logic. It was also used to help me out
+//with getting the Player reference to work over in Game::gameTurn().
 #include <iostream>
 #include <limits>
 #include "game.h"
