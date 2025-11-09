@@ -5,7 +5,6 @@
 #include <random>
 #include "game.h"
 #include "board.h"
-#include "include/board.h"
 
 Game::Game()
     : board(8,8),
