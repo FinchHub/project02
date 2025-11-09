@@ -1,5 +1,6 @@
 #pragma once
 #include <vector>
+#include "status.h"
 
 class Game {
 private:
