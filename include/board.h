@@ -10,8 +10,6 @@ enum BoardElement {
     PLAYER_2
 };
 
-//Board presets?
-
 class Board {
 private: 
     std::vector<std::vector<BoardElement>> grid;
@@ -25,7 +23,6 @@ public:
     void print() const;
     BoardElement getCell(int row, int col) const;
     void setCell(int row, int col, BoardElement value);
-    bool isCellSafe(int row, int col) const; //Not sure if I need this, maybe to check if player can move to a location without going into a wall.
     void generateBoard();
 
 };
