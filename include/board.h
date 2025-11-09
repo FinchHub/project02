@@ -2,6 +2,16 @@
 #include <vector>
 #include <iostream>
 
+// Doing this to hopefully make it a bit easier on me when
+// we turn it into a graphical game.
+enum BoardElement {
+    EMPTY,
+    WALL,
+    CHIP,
+    PLAYER_1,
+    PLAYER_2
+};
+
 class Board {
 private: 
     std::vector<std::vector<char>> grid;
@@ -9,10 +19,10 @@ private:
     int cols;
 
 public:
-    Board();
+    Board(int r = 8, int c = 8);
     virtual ~Board() = default;
 
     void print() const;
-    char getCell(int row, int col) const;
-    void setCell(int row, int col, char value);
+    BoardElement getCell(int row, int col) const;
+    void setCell(int row, int col, BoardElement value);
 };

@@ -7,7 +7,6 @@
 //-Player tracking
 //-Game state variables (so I guess Status enums should go here?)
 //Constructor/Destructor
-//STatus const
 //Display Const
 
 enum Status {
