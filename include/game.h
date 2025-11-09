@@ -1,5 +1,21 @@
 #pragma once
 #include <vector>
+#include "board.cpp"
+
+//Game should:
+//-Have private members to represent board
+//-Player tracking
+//-Game state variables (so I guess Status enums should go here?)
+//Constructor/Destructor
+//STatus const
+//Display Const
+
+enum Status {
+    ONGOING,
+    PLAYER_1_WINS,
+    PLAYER_2_WINS,
+    DRAW
+};
 
 class Game {
 private:
